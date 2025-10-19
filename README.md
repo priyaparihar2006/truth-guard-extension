@@ -42,7 +42,7 @@ UI Framework: Custom CSS + Overlay Components
 
 Clone the repository:
 
-git clone https://github.com/yourusername/truth-guard.git
+git clone https://github.com/priyaparihar2006/truth-guard-extension
 cd truth-guard
 
 
